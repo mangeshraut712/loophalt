@@ -8,7 +8,7 @@ name: CI — selftest suite
 
 on:
   push:
-    branches: [main]
+    branches: [main, validate/concat-sinks-ci]
   pull_request:
 
 permissions:
